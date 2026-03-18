@@ -88,9 +88,10 @@ This public release includes only Qwen 2.5-72B data. Before release, the followi
 If you use this code or data, please cite our paper:
 
 ```bibtex
-@article{belief-robustness-2026,
-  title={...},
-  author={...},
+@article{huang2026vulnerability,
+  title={Vulnerability of LLMs' Stated Belief? LLMs Belief Resistance Check Through Strategic Persuasive Conversation Interventions},
+  author={Huang, Fan and Kwak, Haewoon and An, Jisun},
+  journal={arXiv preprint arXiv:2601.13590},
   year={2026}
 }
 ```
